@@ -9,6 +9,7 @@ Sử dụng **LocationIQ API** để lấy dữ liệu gợi ý.
 
 -  Tìm kiếm địa chỉ theo từ khóa (có debounce 1s).
 -  Hiển thị danh sách gợi ý địa điểm.
+-  Highlight từ khóa tìm kiếm.
 -  Mở chỉ đường trên Google Maps.
 -  Hỗ trợ gõ tiếng Việt.
 
